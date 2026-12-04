@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.14](https://github.com/wopjs/gzip-size/compare/v0.1.13...v0.1.14) (2026-12-03)
+
+
+### Build System
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#59](https://github.com/wopjs/gzip-size/issues/59)) ([c975c0b](https://github.com/wopjs/gzip-size/commit/c975c0bfbe6af5ef4dd2e1f5dc99dfb1330c62ac))
+* **deps-dev:** bump the dev-deps group with 3 updates ([#58](https://github.com/wopjs/gzip-size/issues/58)) ([227594b](https://github.com/wopjs/gzip-size/commit/227594b2cc7ad341c1b14edeac959fba48fc763e))
+
 ## [0.1.13](https://github.com/wopjs/gzip-size/compare/v0.1.12...v0.1.13) (2026-11-02)
 
 
