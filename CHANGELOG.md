@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.15](https://github.com/wopjs/gzip-size/compare/v0.1.14...v0.1.15) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update minimatch and semver ([0052454](https://github.com/wopjs/gzip-size/commit/0052454efd5df7fcec8cc75f602beca851492925))
+
 ## [0.1.14](https://github.com/wopjs/gzip-size/compare/v0.1.13...v0.1.14) (2026-12-03)
 
 
