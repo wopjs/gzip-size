@@ -37,8 +37,8 @@
     "yoctocolors": "^2.2.0"
   },
   "devDependencies": {
-    "@wopjs/eslint-config": "^0.1.87",
-    "eslint": "^10.16.0",
-    "prettier": "^3.10.1"
+    "@wopjs/eslint-config": "^0.1.89",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3"
   }
 }
